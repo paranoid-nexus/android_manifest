@@ -41,6 +41,9 @@
            fetch="https://github.com/paranoid-nexus"
            revision="16"/>
 
+  <remote  name="nexus-gitlab"
+           fetch="https://gitlab.com/nexusosplus"/>
+
   <include name="system.xml"/>
   <include name="override.xml"/>
   <include name="vendor.xml"/>
