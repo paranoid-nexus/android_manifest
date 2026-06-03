@@ -1,5 +1,7 @@
 # Nexus Android Manifest #
 
+![Banner](https://github.com/user-attachments/assets/6faae9ce-1820-48ec-8590-1ba7bb0ae84f)
+
 ### Initialize Nexus ###
 
 **Initialize full repository (useful for developers)**
