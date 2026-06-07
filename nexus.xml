@@ -48,6 +48,7 @@
   <project path="frameworks/base" name="android_frameworks_base" remote="nexus" />
   <project path="frameworks/libs/systemui" name="android_frameworks_libs_systemui" remote="nexus" />
   <project path="frameworks/native" name="android_frameworks_native" remote="nexus" />
+  <project path="frameworks/opt/net/wifi" name="android_frameworks_opt_net_wifi" remote="nexus" />
   <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="nexus" />
 
   <!-- Hardware -->
