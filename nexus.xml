@@ -88,6 +88,7 @@
   <project path="system/core" name="android_system_core" remote="nexus" />
   <project path="system/extras" name="android_system_extras" remote="nexus" />
   <project path="system/media" name="android_system_media" remote="nexus" />
+  <project path="system/memory/libdmabufheap" name="android_system_memory_libdmabufheap" remote="nexus" />
   <project path="system/memory/libion" name="android_system_memory_libion" remote="nexus" />
   <project path="system/memory/lmkd" name="android_system_memory_lmkd" remote="nexus" />
   <project path="system/memory/libmeminfo" name="android_system_memory_libmeminfo" remote="nexus" />
