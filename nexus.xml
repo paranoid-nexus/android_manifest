@@ -42,6 +42,7 @@
   <project path="external/libjxl" name="android_external_libjxl" remote="nexus" />
   <project path="external/mksh" name="android_external_mksh" remote="nexus" />
   <project path="external/setupcompat" name="android_external_setupcompat" remote="nexus" />
+  <project path="external/tinyalsa" name="android_external_tinyalsa" remote="nexus" />
   <project path="external/tinycompress" name="android_external_tinycompress" remote="nexus" />
   <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" remote="nexus" />
   <project path="external/zstd" name="android_external_zstd" remote="nexus" />
