@@ -47,6 +47,7 @@
   <project path="external/libpng" name="android_external_libpng" remote="nexus" />
   <project path="external/libppd" name="android_external_libppd" remote="nexus" />
   <project path="external/mksh" name="android_external_mksh" remote="nexus" />
+  <project path="external/selinux" name="android_external_selinux" remote="nexus" />
   <project path="external/setupcompat" name="android_external_setupcompat" remote="nexus" />
   <project path="external/tinyalsa" name="android_external_tinyalsa" remote="nexus" />
   <project path="external/tinycompress" name="android_external_tinycompress" remote="nexus" />
