@@ -135,6 +135,7 @@
   <project path="system/core" name="android_system_core" remote="nexus" />
   <project path="system/extras" name="android_system_extras" remote="nexus" />
   <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="nexus" />
+  <project path="system/gsid" name="android_system_gsid" remote="nexus" />
   <project path="system/libfmq" name="android_system_libfmq" remote="nexus" />
   <project path="system/libufdt" name="android_system_libufdt" remote="nexus" />
   <project path="system/libziparchive" name="android_system_libziparchive" remote="nexus" />
