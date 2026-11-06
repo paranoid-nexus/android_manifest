@@ -24,8 +24,7 @@
   <project path="bootable/recovery" name="android_bootable_recovery" remote="nexus" />
 
   <!-- Device -->
-  <project path="device/nexus/sepolicy/common" name="android_device_nexus_sepolicy" remote="nexus" revision="17-common" />
-  <project path="device/nexus/sepolicy/legacy" name="android_device_nexus_sepolicy" remote="nexus" revision="17-legacy" />
+  <project path="device/nexus/sepolicy" name="android_device_nexus_sepolicy" remote="nexus" revision="17" />
   <project path="device/qcom/common" name="android_device_qcom_common" remote="nexus" >
     <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk"/>
   </project>
