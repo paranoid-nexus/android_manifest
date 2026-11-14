@@ -91,6 +91,7 @@
   <project path="hardware/qcom-caf/sm8750/gps" name="android_hardware_qcom_gps" remote="nexus" revision="vauxite-8750" />
   <project path="hardware/qcom-caf/sm8850/audio/agm" name="android_vendor_qcom_opensource_agm" remote="los" revision="lineage-24.0-caf-sm8850" />
   <project path="hardware/qcom-caf/sm8850/audio/graphservices" name="android_vendor_qcom_opensource_audioreach-graphservices" remote="los" revision="lineage-24.0-caf-sm8850" />
+  <project path="hardware/qcom-caf/sm8850/audio/mcs" name="android_vendor_qcom_opensource_audio_mcs" remote="los" revision="lineage-24.0-caf-sm8850" />
   <project path="hardware/qcom-caf/sm8850/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" remote="los" revision="lineage-24.0-caf-sm8850" />
   <project path="hardware/qcom-caf/sm8850/audio/primary-hal" name="android_hardware_qcom_audio-ar" remote="los" revision="lineage-24.0-caf-sm8850" />
   <project path="hardware/qcom-caf/sm8850/data-ipa-cfg-mgr" name="android_vendor_qcom_opensource_data-ipa-cfg-mgr" remote="los" revision="lineage-24.0-caf-sm8850" />
