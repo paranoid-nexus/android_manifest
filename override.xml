@@ -20,7 +20,6 @@
   <remove-project name="platform/external/exfatprogs" />
   <remove-project name="platform/external/gptfdisk" />
   <remove-project name="platform/external/jemalloc_new" />
-  <remove-project name="platform/external/json-c" />
   <remove-project name="platform/external/libjxl" />
   <remove-project name="platform/external/mksh" />
   <remove-project name="platform/external/selinux" />
